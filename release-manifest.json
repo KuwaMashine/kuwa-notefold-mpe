@@ -1,0 +1,18 @@
+{
+  "release": "2026-12-03",
+  "devices": [
+    {
+      "old": "EMUK NoteFold MPE 0.3.amxd",
+      "name": "Kuwa NoteFold MPE 0.3.amxd",
+      "title": "NoteFold MPE",
+      "slug": "notefold-mpe",
+      "group": "core",
+      "published_before_sha256": "6b2cc5513e05966da1ca19566b284cd0b52d50ce0d4f87470108236e800374f7",
+      "sha256": "c30bc7e6222559d84dc59bf8240ac0a8dba8353545d82a8971698df4860f5e05",
+      "bytes": 219197,
+      "repository": "kuwa-notefold-mpe",
+      "parameter_identity_preserved": true,
+      "embedded_support_code_preserved": true
+    }
+  ]
+}
